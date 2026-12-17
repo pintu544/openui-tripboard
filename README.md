@@ -6,7 +6,7 @@ TripBoard is a small original app built for the [Burn The Chat OpenUI Buildathon
 
 ## Try it
 
-- Live demo: https://jm251.github.io/openui-tripboard/
+- Live demo: https://maintainer.github.io/openui-tripboard/
 - Pick a scenario (a 2-day Jaipur trip, a laptop shortlist, weeknight meals) or type your own request.
 - Click follow-up buttons on the board ("Make it cheaper", "More food stops", "Slower pace") and watch a new OpenUI Lang program stream in.
 - Tick checklist items, then edit the OpenUI Lang in the inspector and see the board re-render live, with renderer errors reported instead of a crash.
